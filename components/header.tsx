@@ -21,13 +21,13 @@ export function Header() {
       <div className="bg-primary text-primary-foreground">
         <div className="container mx-auto px-4 py-2 flex justify-between items-center text-sm">
           <div className="flex items-center gap-6">
-            <a href="tel:+27123456789" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
+            <a href="tel:+27638140491" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
               <Phone className="h-4 w-4" />
-              <span className="hidden sm:inline">+27 12 345 6789</span>
+              <span className="hidden sm:inline">+27 63 814 0491</span>
             </a>
             <div className="hidden md:flex items-center gap-2">
               <MapPin className="h-4 w-4" />
-              <span>123 Main Road, Johannesburg</span>
+              <span>Port Elizabeth, South Africa</span>
             </div>
           </div>
           <div className="flex items-center gap-4">

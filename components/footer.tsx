@@ -97,19 +97,19 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-sidebar-primary flex-shrink-0 mt-0.5" />
                 <span className="text-sidebar-foreground/80">
-                  123 Main Road, Midrand,<br />Johannesburg, 1685
+                  Port Elizabeth,<br />South Africa
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-sidebar-primary flex-shrink-0" />
-                <a href="tel:+27123456789" className="text-sidebar-foreground/80 hover:text-sidebar-primary transition-colors">
-                  +27 12 345 6789
+                <a href="tel:+27638140491" className="text-sidebar-foreground/80 hover:text-sidebar-primary transition-colors">
+                  +27 63 814 0491
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 text-sidebar-primary flex-shrink-0" />
-                <a href="mailto:sales@metromotors.co.za" className="text-sidebar-foreground/80 hover:text-sidebar-primary transition-colors">
-                  sales@metromotors.co.za
+                <a href="mailto:mering.kevin@yahoo.com" className="text-sidebar-foreground/80 hover:text-sidebar-primary transition-colors">
+                  mering.kevin@yahoo.com
                 </a>
               </li>
               <li className="flex items-start gap-3">

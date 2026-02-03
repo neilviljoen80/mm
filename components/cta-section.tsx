@@ -20,7 +20,7 @@ export function CTASection() {
 
             <div className="mt-8 space-y-4">
               <a 
-                href="tel:+27123456789" 
+                href="tel:+27638140491" 
                 className="flex items-center gap-4 p-4 bg-muted rounded-lg hover:bg-muted/80 transition-colors"
               >
                 <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center">
@@ -28,12 +28,12 @@ export function CTASection() {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Call us now</p>
-                  <p className="text-lg font-semibold text-foreground">+27 12 345 6789</p>
+                  <p className="text-lg font-semibold text-foreground">+27 63 814 0491</p>
                 </div>
               </a>
 
               <a 
-                href="mailto:sales@metromotors.co.za" 
+                href="mailto:mering.kevin@yahoo.com" 
                 className="flex items-center gap-4 p-4 bg-muted rounded-lg hover:bg-muted/80 transition-colors"
               >
                 <div className="w-12 h-12 bg-secondary rounded-full flex items-center justify-center">
@@ -41,7 +41,7 @@ export function CTASection() {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Email us</p>
-                  <p className="text-lg font-semibold text-foreground">sales@metromotors.co.za</p>
+                  <p className="text-lg font-semibold text-foreground">mering.kevin@yahoo.com</p>
                 </div>
               </a>
             </div>
