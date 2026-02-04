@@ -35,13 +35,15 @@ export function Footer() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
           {/* Company Info */}
           <div className="sm:col-span-2 lg:col-span-1">
-            <Image
-              src="/images/metro-motors-logo.png"
-              alt="Metro Motors"
-              width={140}
-              height={70}
-              className="h-16 w-auto mb-6 brightness-0 invert"
-            />
+            <div className="bg-white rounded-lg p-3 inline-block mb-6">
+              <Image
+                src="/images/metro-motors-logo.png"
+                alt="Metro Motors"
+                width={140}
+                height={70}
+                className="h-14 w-auto"
+              />
+            </div>
             <p className="text-sidebar-foreground/80 leading-relaxed mb-6">
               Your trusted partner for quality new and pre-owned vehicles. 
               Serving South African car buyers since 2009.
@@ -97,19 +99,19 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-sidebar-primary flex-shrink-0 mt-0.5" />
                 <span className="text-sidebar-foreground/80">
-                  123 Main Road, Midrand,<br />Johannesburg, 1685
+                  Port Elizabeth,<br />South Africa
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-sidebar-primary flex-shrink-0" />
-                <a href="tel:+27123456789" className="text-sidebar-foreground/80 hover:text-sidebar-primary transition-colors">
-                  +27 12 345 6789
+                <a href="tel:+27638140491" className="text-sidebar-foreground/80 hover:text-sidebar-primary transition-colors">
+                  +27 63 814 0491
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 text-sidebar-primary flex-shrink-0" />
-                <a href="mailto:sales@metromotors.co.za" className="text-sidebar-foreground/80 hover:text-sidebar-primary transition-colors">
-                  sales@metromotors.co.za
+                <a href="mailto:mering.kevin@yahoo.com" className="text-sidebar-foreground/80 hover:text-sidebar-primary transition-colors">
+                  mering.kevin@yahoo.com
                 </a>
               </li>
               <li className="flex items-start gap-3">
