@@ -35,13 +35,15 @@ export function Footer() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
           {/* Company Info */}
           <div className="sm:col-span-2 lg:col-span-1">
-            <Image
-              src="/images/metro-motors-logo.png"
-              alt="Metro Motors"
-              width={140}
-              height={70}
-              className="h-16 w-auto mb-6 brightness-0 invert"
-            />
+            <div className="bg-white rounded-lg p-3 inline-block mb-6">
+              <Image
+                src="/images/metro-motors-logo.png"
+                alt="Metro Motors"
+                width={140}
+                height={70}
+                className="h-14 w-auto"
+              />
+            </div>
             <p className="text-sidebar-foreground/80 leading-relaxed mb-6">
               Your trusted partner for quality new and pre-owned vehicles. 
               Serving South African car buyers since 2009.
